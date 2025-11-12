@@ -8,7 +8,7 @@
     <td><a href="Features%5CRegistry-Manager"><img src="https://github.com/user-attachments/assets/79126cad-d415-4c9d-89a9-0da8006c232c" width="200"/></a></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/cb81c5d9-dd63-43a4-9532-7a6438f090b0" width="200"/></td>
+    <td><a href="Features%5CRemote-Shell"><img src="https://github.com/user-attachments/assets/cb81c5d9-dd63-43a4-9532-7a6438f090b0" width="200"/></a></td>
     <td><img src="https://github.com/user-attachments/assets/d3616053-1e07-4f5a-9a6c-15bd25acaa0d" width="200"/></td>
     <td></td>
   </tr>
