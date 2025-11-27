@@ -36,10 +36,8 @@
 
 ## Multi Line String (MSZ)
 
-<p align
+<p align="center">
 <img max-width="100%" src="https://github.com/user-attachments/assets/462fa37a-e891-4f67-8d86-9ffba7acf2b1" />
-="center">
-
 </p>
 
 ## DWORD / QWORD
