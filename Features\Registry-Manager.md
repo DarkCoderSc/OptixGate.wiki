@@ -31,25 +31,27 @@
 ## String (SZ)
 
 <p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/025332aa-0838-465d-96e0-79fe0478bd93" />
+<img max-width="100%" src="https://github.com/user-attachments/assets/9096dff4-3a2c-4151-9eb6-f2f7647876c1" />
 </p>
 
 ## Multi Line String (MSZ)
 
-<p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/0a078a03-7697-4c77-bb6a-689fe40f211a" />
+<p align
+<img max-width="100%" src="https://github.com/user-attachments/assets/462fa37a-e891-4f67-8d86-9ffba7acf2b1" />
+="center">
+
 </p>
 
 ## DWORD / QWORD
 
 <p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/01131cfd-008d-47e7-ae14-1467139242b7" />
+<img max-width="100%" src="https://github.com/user-attachments/assets/9bf7109f-cbc5-46a3-a1ad-0185c8fa86c0" />
 </p>
 
 ## Binary
 
 <p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/9702f1a1-c3ca-4e16-b620-3ec880a6022b)" />
+<img max-width="100%" src="https://github.com/user-attachments/assets/1b643c95-664d-496a-9400-29384b1b05c1" />
 </p>
 
 ## Value Converter (Switch)
