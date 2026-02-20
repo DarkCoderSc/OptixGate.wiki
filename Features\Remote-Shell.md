@@ -11,3 +11,17 @@ This capability is essential for remote system management, as it enables the exe
 The Remote Shell is fully multi-instance and multiplexed, meaning you can run an unlimited number of independent, stateful shell sessions-organized as tabs, separate windows, or both. In essence, this feature functions as a custom, integrated alternative to SSH or WinRM within Optix.
 
 ---
+
+# Actions
+
+<p align="center">
+<img alt="sshot-2" src="https://github.com/user-attachments/assets/98ee3ada-f2b1-4998-a501-f3f8f40b2cd7" />
+</p>
+
+1. Request a new remote shell instance.
+2. Delete the current remote shell instance. This action will close the session and permanently remove its contents.
+3. Close the current remote shell instance. You will no longer be able to send commands or receive data for this session, but its contents will remain accessible.
+4. Send a break signal (Ctrl+C) to the current remote shell session. This interrupts the currently running command.
+5. Rename the current shell session.
+6. Save the current remote shell session content. This allows you to keep a record of the commands executed and their corresponding output.
+7. This list allows you to switch between remote shell sessions. If a session has been closed but not explicitly deleted, it remains accessible from this list.
