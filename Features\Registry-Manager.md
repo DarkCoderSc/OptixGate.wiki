@@ -1,6 +1,6 @@
 # Registry Manager
 
-<img alt="Registry Manager" src="https://github.com/user-attachments/assets/e56f5aa3-a7f3-4b91-83b6-6053f667a1d9" />
+<img alt="sshot-1" src="https://github.com/user-attachments/assets/4f69a2ce-4b11-4d80-8af7-c05deba5bc84" />
 
 ---
 
@@ -31,25 +31,25 @@
 ## String (SZ)
 
 <p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/9096dff4-3a2c-4151-9eb6-f2f7647876c1" />
+<img alt="sshot-3" src="https://github.com/user-attachments/assets/d8336f3f-dc34-4583-b0cf-318480180d22" />
 </p>
 
 ## Multi Line String (MSZ)
 
 <p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/462fa37a-e891-4f67-8d86-9ffba7acf2b1" />
+<img alt="sshot-2" src="https://github.com/user-attachments/assets/435c9ee5-dcb9-4871-96f0-7a39c273ddec" />
 </p>
 
 ## DWORD / QWORD
 
 <p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/9bf7109f-cbc5-46a3-a1ad-0185c8fa86c0" />
+<img alt="sshot-4" src="https://github.com/user-attachments/assets/9925ef67-d619-43fe-93e0-e8a8f7a740d6" />
 </p>
 
 ## Binary
 
 <p align="center">
-<img max-width="100%" src="https://github.com/user-attachments/assets/1b643c95-664d-496a-9400-29384b1b05c1" />
+<img alt="sshot-5" src="https://github.com/user-attachments/assets/2d1a076b-5783-4fe7-963f-874648c8733c" />
 </p>
 
 ## Value Converter (Switch)
