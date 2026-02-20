@@ -1,6 +1,6 @@
 # File Manager
 
-<img alt="sshot-8" src="https://github.com/user-attachments/assets/1d1a781b-8032-4917-bd84-675865a0585e" />
+<img alt="sshot-1" src="https://github.com/user-attachments/assets/165a2b30-5cda-4490-8615-ac8c1bb9aeaf" />
 
 ---
 
@@ -41,4 +41,4 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 * Blue: Read Only
 * Green: Full Access
 
-<img alt="sshot-1" src="https://github.com/user-attachments/assets/9e241077-ec4e-4219-8c90-8d767a81165e" />
+<img alt="sshot-1" src="https://github.com/user-attachments/assets/4c2169ca-3254-4aae-acf1-099f7b381858" />
