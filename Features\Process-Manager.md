@@ -1,6 +1,6 @@
 # Process Manager
 
-<img alt="Process List" src="https://github.com/user-attachments/assets/2c06d453-d169-4021-bdd7-e2d79b72052c" />
+<img alt="sshot-2" src="https://github.com/user-attachments/assets/bf673ab4-c983-46a6-9fc9-e2aa3c32a5e6" />
 
 ---
 
@@ -32,14 +32,14 @@ Gracefully terminate the selected process by opening it with the `PROCESS_TERMIN
 ### Process Dump (Memory Dump)
 
 <p align=center>
-<img alt="Process Dump" src="https://github.com/user-attachments/assets/319c0df4-c2c5-4f79-931b-15fb4f763573" />
+<img alt="sshot-1" src="https://github.com/user-attachments/assets/ddfdf134-e5fd-40d8-848a-41b3267d4554" />
 </p>
 
 Dump the memory of the selected process using the `MiniDumpWriteDump` API. You can select the desired minidump types from the dedicated user interface. By default, the most suitable options for common use cases are preselected, but you may adjust them as needed. For detailed information about each flag, refer to the official Microsoft documentation.
 
 Process Dump is an Optix Task, meaning it runs as a background and possible long-running operation. Once the task completes successfully, the generated dump file can be downloaded from the Optix Task window. By default, the dump file is saved as a temporary file in the system's temp directory. However, you can specify a custom output path if desired.
 
-<img alt="Dump Task Success" src="https://github.com/user-attachments/assets/cd4e9de0-b7b6-4731-beb5-9b5ae0f9f17e" />
+<img alt="sshot-3" src="https://github.com/user-attachments/assets/4dd548af-a1f2-4642-a653-a3398a79ff08" />
 
 **Note: This is currently the only supported method. Additional methods will be available in future updates.**
 
