@@ -1,6 +1,6 @@
 # Remote Shell
 
-<img alt="Remote Shell" src="https://github.com/user-attachments/assets/0d935686-2de1-4984-839d-a68454f88070" />
+<img alt="sshot-1" src="https://github.com/user-attachments/assets/704364c1-0704-45b1-80eb-66d6c69bcd1a" />
 
 ---
 
