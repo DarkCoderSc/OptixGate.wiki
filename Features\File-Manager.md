@@ -68,3 +68,7 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 - [ ] Create new plain text file
 - [ ] Read / write plain text file
 - [ ] Browsing history like web browsers (tied to remote machine)
+
+### Legend
+- [x] Implemented (Latest version)
+- [ ] Planned for a future release
