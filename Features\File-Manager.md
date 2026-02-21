@@ -42,3 +42,29 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 * Green: Full Access
 
 <img alt="sshot-1" src="https://github.com/user-attachments/assets/4c2169ca-3254-4aae-acf1-099f7b381858" />
+
+---
+
+## Feature Roadmap
+
+[x] Enumerate folders and files
+[x] Upload file
+[x] Download file
+[x] Resolve current working directory permissions
+[x] Resolve folder / file permissions (SDDL format + human-readable)
+[x] Color folders based on permissions
+[x] Go to folder (support expanding environment variables)
+[x] Browsing history for Go back / Go forward
+[x] Folder tree mode: display browsed folder hierarchy as a tree (default: no)
+[x] Resolve file size
+[x] Resolve file creation, last modification, and last access dates
+[] Resolve file attributes (e.g. hidden, archived, system etc..)
+[] Create new folder
+[] Delete folder / file
+[] Copy / Cut item [folder / file]
+[] Paste item [folder / file]
+[] User-defined favorite remote system locations (tied to remote machine)
+[] Generic list of locations of interest that can be extended and shared across all machines
+[] Create new plain text file
+[] Read / write plain text file
+[] Browsing history like web browsers (tied to remote machine)
