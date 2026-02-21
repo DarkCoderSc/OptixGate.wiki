@@ -50,3 +50,27 @@ In the process list, you can access several options and filters:
 * *Exclude Different Architecture:* Hides processes whose architecture does not match that of the Client. This option is useful for focusing on processes that are more likely to be compatible with certain functions.
 * *Exclude Unreachable Processes:* Hides processes that appear to be inaccessible, usually due to insufficient permissions. This may occur when the Client is running under a user context without the privileges required to interact with those processes.
 * *Color Background Option:* Highlights processes with specific characteristics. Currently, a blue background indicates a process running with elevated privileges, while a green background identifies the Client process itself and purple identifies system process.
+
+---
+
+## Feature Roadmap
+
+- [x] Enumerate running processes
+- [x] Terminate a process, with confirmation of successful execution
+- [x] Color-code processes based on their security context (standard user, administrator, system)
+- [x] Retrieve the process command line (when available)
+- [x] Retrieve the process user context and associated machine or domain
+- [x] Retrieve the process session ID
+- [x] Retrieve the process thread count
+- [x] Retrieve the parent process ID (PPID)
+- [x] Retrieve the process creation timestamp (spawn time)
+- [x] Identify the process architecture (x86 or x64)
+- [x] Dump process memory using the `MiniDumpWriteDump` technique
+- [x] Provide exclusions for inaccessible processes (for example, those restricted by insufficient permissions or architecture mismatch)
+- [ ] Enumerate loaded modules for a specific process
+- [ ] Dump a process module with PE reconstruction, when applicable
+- [ ] Display the process virtual memory map
+
+### Legend
+- [x] Implemented (Latest version)
+- [ ] Planned for a future release
