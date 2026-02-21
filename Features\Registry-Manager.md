@@ -8,7 +8,7 @@
 
 ---
 
-# Collected Information
+## Collected Information
 
 - Key names
 - Value names
@@ -16,7 +16,7 @@
 - Value content (string / printable representation)
 - Key permissions, which are not currently displayed but are used by the interface to determine which actions are allowed on a given  hive or key (for example, enumerating sub-keys, creating or editing values, or deleting keys or values).
 
-# Implemented Functions
+## Implemented Functions
 
 - Navigate to a registry location using the full path (for example: `HKEY_CURRENT_USER\Software`) or its shortened form (for example: `HKCU\Software`).
 - Create a new key.
@@ -28,25 +28,25 @@
 - Rename a value.
 - Delete a value.
 
-## String (SZ)
+### String (SZ)
 
 <p align="center">
 <img alt="sshot-3" src="https://github.com/user-attachments/assets/d8336f3f-dc34-4583-b0cf-318480180d22" />
 </p>
 
-## Multi Line String (MSZ)
+### Multi Line String (MSZ)
 
 <p align="center">
 <img alt="sshot-2" src="https://github.com/user-attachments/assets/435c9ee5-dcb9-4871-96f0-7a39c273ddec" />
 </p>
 
-## DWORD / QWORD
+### DWORD / QWORD
 
 <p align="center">
 <img alt="sshot-4" src="https://github.com/user-attachments/assets/9925ef67-d619-43fe-93e0-e8a8f7a740d6" />
 </p>
 
-## Binary
+### Binary
 
 <p align="center">
 <img alt="sshot-5" src="https://github.com/user-attachments/assets/2d1a076b-5783-4fe7-963f-874648c8733c" />
@@ -62,6 +62,29 @@ The value converter is an interesting feature not available in the native Window
 - When Binary data contains identifiable strings, they are extracted and converted into a String or Multi-String. Any binary segments that do not represent valid text are ignored.
 - When Binary data can represent a DWORD or QWORD, the converter attempts a numeric transformation. If the Binary source contains a QWORD but the target is a DWORD, the value is split accordingly.
 
-# Available Options
+## Available Options
 
 - Hide "unenumerable" keys (default: true): during key enumeration, the system checks the permissions associated with each key to determine which actions are available to the user. When this option is enabled, only hives or keys with sufficient read permissions are displayed in the registry tree, ensuring that inaccessible locations remain hidden.
+
+---
+
+## Feature Roadmap
+
+- [x] Enumerate registry keys
+- [x] Enumerate registry key values (Name, Type, and Preview Data)
+- [x] Resolve registry key DACL (SDDL format) to define authorized actions
+- [x] Rename a registry key
+- [x] Rename a registry key value
+- [x] Delete a registry key
+- [x] Delete a registry key value
+- [x] Create a new registry key
+- [x] Create or modify a registry value (types: SZ, MSZ, DWORD, QWORD, Binary)
+- [x] Convert a registry value type to another (when applicable)
+- [ ] Perform a registry search (for key, value, or data)
+- [ ] User-defined favorite remote system locations (tied to remote machine)
+- [ ] Generic list of locations of interest that can be extended and shared across all machines
+- [ ] Browsing history like web browsers (tied to remote machine)
+
+### Legend
+- [x] Implemented (Latest version)
+- [ ] Planned for a future release
