@@ -58,6 +58,7 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 - [x] Folder tree mode: display browsed folder hierarchy as a tree (default: no)
 - [x] Resolve file size
 - [x] Resolve file creation, last modification, and last access dates
+- [x] Stream readable file content to the Optix content streaming feature.
 - [ ] Resolve file attributes (e.g. hidden, archived, system etc..)
 - [ ] Create new folder
 - [ ] Delete folder / file
