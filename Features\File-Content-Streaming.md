@@ -30,3 +30,18 @@ Displays extracted ANSI and Unicode strings from the current page. This view is 
 4. Instead of navigating sequentially (previous/next), you can jump directly to a specific page by entering its number.
 5. The page size can be adjusted dynamically to increase or decrease the amount of content displayed. The maximum limit is 400 KiB to prevent performance or memory issues.
 6. Displays the available options, including the ability to view the string extracted from the current page.
+
+---
+
+## Feature Roadmap
+
+- [x] Display remote file content as hex table
+- [x] Show ANSI or Unicode encoded strings from the current page
+- [x] Download the currently opened file from the remote system
+- [x] Adjust the size of the display page
+- [ ] Enable write access to the file system (if allowed by file ACL)
+- [ ] Maintain a history of streamed file names, similar to web browsers, tied to the remote machine
+
+### Legend
+- [x] Implemented (Latest version)
+- [ ] Planned for a future release
