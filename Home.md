@@ -1,3 +1,5 @@
+# Get Started
+
 # Main Features
 
 <table align=center>
