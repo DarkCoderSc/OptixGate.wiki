@@ -36,9 +36,9 @@ git clone https://github.com/DarkCoderSc/OptixGate.git
 Before building Optix Gate, the environment requires two core component libraries. These extend the standard Delphi capabilities to provide the specific look and functionality of the application:
 
 - **NeoFlat (Internal):** A custom component developed specifically for this project. It handles the retro "flat" user interface (UI) design, giving the application its unique oldschool aesthetic.
-- **VirtualTrees (External):** Developed by [JAM Software](https://www.jam-software.com/virtual-treeview), this is an industry-standard library that replaces the basic Windows list and tree views. It allows OptixGate to handle large amounts of data with high performance and advanced visual customization.
+- **Virtual Treeview (External):** Developed by [JAM Software](https://www.jam-software.com/virtual-treeview), this is an industry-standard library that replaces the basic Windows list and tree views. It allows OptixGate to handle large amounts of data with high performance and advanced visual customization.
 
-## Install NeoFlat
+### Install NeoFlat
 
 1. Navigate to: `PROJECT_ROOT\Core\VCL\NeoFlat`
 
@@ -58,3 +58,25 @@ A confirmation message box should appear to indicate that the components have be
 6. Once the build is successful, **Close the IDE**. If prompted to save changes, click **Yes**
 
 > Since version 2.0.1, the external component OMultiPanel has been integrated directly into the NeoFlat package for convenience, reducing the need for additional configuration, particularly for those unfamiliar with the Delphi environment. As OMultiPanel has not been maintained for several years, I plan to update it in the near future, although it is not my top priority. My goal is to port the component's code to a more modern Delphi version, eliminating the compilation warnings (which are currently hidden in the unit via `{$WARNINGS OFF}`) and optimizing its performance.
+
+---
+
+### Install Virtual TreeView Using the GetIt Package Manager
+
+Virtual TreeView can be easily installed through the integrated **GetIt Package Manager**, eliminating the need to manually download the component's source code, compile various package parts, or adjust the library paths in the Delphi IDE. This streamlined process ensures that everything is handled automatically.
+
+1. **Open GetIt Package Manager:** In the Delphi IDE, navigate to the top menu and select Tools > GetIt Package Manager.
+
+<img alt="Open GetIt Package Manager" src="https://github.com/user-attachments/assets/dc974fde-02cd-434d-8d39-6b0cef121905" />
+
+2. **Search and Install**: In the search bar at the top right of the GetIt window, type **Virtual TreeView**. Locate the Virtual TreeView package (usually provided by JAM Software) AND Click the **Install** button.
+
+<img alt="Locate and Install Virtual Treeview" src="https://github.com/user-attachments/assets/6a4159e3-b8b5-4a4e-9c0d-f70e1b622c48" />
+
+A license agreement will appear; click Agree All to proceed.
+
+Delphi will automatically download, compile, and register the components. It will also handle the Library Paths for both 32-bit and 64-bit platforms automatically.
+
+<img alt="Package Installed" src="https://github.com/user-attachments/assets/323fe5e0-f515-43d2-8196-7b8f87af7600" />
+
+Note: Once the installation is complete, you may restart the IDE. 
