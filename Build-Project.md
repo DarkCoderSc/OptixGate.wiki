@@ -80,3 +80,69 @@ Delphi will automatically download, compile, and register the components. It wil
 <img alt="Package Installed" src="https://github.com/user-attachments/assets/323fe5e0-f515-43d2-8196-7b8f87af7600" />
 
 Note: Once the installation is complete, you may restart the IDE. 
+
+## Build Server and Client (GUI)
+
+### Definitions
+
+The public version of Optix consists of two distinct applications, each available in two different flavors. These applications are designed to work together, allowing communication and control between a client and server. Here’s an in-depth look at each component:
+
+#### Optix Server
+
+Optix Server is the core component that enables you to access and manage remote machines. It acts as the central control hub, providing administrators with the ability to manage multiple client devices remotely. This is the "command and control" part of the system, responsible for initiating and handling connections to the client applications.
+
+#### Optix Client
+
+Optix Client is the counterpart to Optix Server. It is the application that receives control commands from the server, allowing remote management and interaction with the machine. The client securely* connects to an Optix Server, and **it is crucial that both the client and server are running the same version to ensure compatibility and proper communication**.
+
+#### Flavors of Optix: With or Without OpenSSL Support
+
+Optix comes in two versions, allowing you to decide whether or not to include OpenSSL support.
+
+* **With OpenSSL Support:** This version provides full encryption and mutual authentication between the Optix Client and Optix Server. It ensures secure communication by encrypting network traffic, preventing it from being exposed to potential eavesdropping or tampering by malicious actors. This is the recommended version for most use cases, especially in production environments, as it guarantees the integrity and confidentiality of your data.
+* **Without OpenSSL Support:** This version does not include OpenSSL, meaning that network traffic is transmitted in clear text (no encryption). Additionally, mutual authentication between the client and server is not supported. This leaves the connection vulnerable to attacks such as server takeover or man-in-the-middle (MITM), where a malicious actor could intercept, modify, or eavesdrop on the communication.
+
+Optix without OpenSSL support is primarily intended for use in isolated lab environments where encryption and authentication is not a concern. It is useful if you need a 100% standalone client application and do not want to distribute or rely on external OpenSSL DLLs. 
+
+It is important to note that Optix Server with OpenSSL support cannot work with Optix Client without OpenSSL support, and vice versa. 
+
+### Building Optix from Delphi IDE
+
+The Optix project consists of two flavors (with and without OpenSSL support) and is organized into **Delphi Project Group files**. These files are used to manage and compile the entire project correctly, so it is important not to open individual Delphi project files directly.
+
+#### Opening the Project Group Files
+
+To open the project, locate the corresponding **Project Group** file (Client or Server) and open it in Delphi. The files are named with the `.groupproj` extension and can be opened either by double-clicking the file or through the Delphi IDE. 
+
+- **Optix Server**: The project group file for the server is located in `PROJECT_ROOT\Server\OptixGateGroup.groupproj`.
+- **Optix Client**: The project group file for the client is located in `PROJECT_ROOT\Client GUI\Client_GUIGroup.groupproj`.
+
+When you open the project group file in Delphi, you will see multiple project configurations. Each configuration has a flavor that is suffixed with `_OpenSSL`, indicating it is compiled with OpenSSL support.
+
+##### Choosing the Target Platform (32-bit or 64-bit)
+
+For each project flavor (Optix Server or Optix Client), you can choose to compile the version for either the **Windows 64-bit** or **Windows 32-bit** platform. The default platform is typically Windows 64-bit, but if you need to compile for 32-bit, here's how to do it:
+
+1. In Delphi IDE, go to the **Project Manager** pane.
+2. Locate **Target Platforms** and expand it by clicking on the small arrow next to it.
+3. Double-click on the platform you wish to activate (either **Windows 32-bit** or **Windows 64-bit**). The active platform will be displayed in bold.
+
+To build the entire Optix project (whether Server or Client), the easiest way is to use the **Build All Projects** option. In Delphi IDE, go to the main menu and select **Project > Build All Projects**.
+
+Delphi will compile all the projects in the group, including both flavors (OpenSSL and NoSSL), and output the binaries to the respective folders.
+
+The compiled binaries will be placed in the following directories based on the target platform:
+
+- **For 64-bit Windows**: `PROJECT_ROOT\Server\bins\OpenSSL\Win64\Release\` (for Optix Server with OpenSSL) or `PROJECT_ROOT\Client GUI\bins\OpenSSL\Win64\Release\` (for Optix Client with OpenSSL).
+- **For 64-bit Windows**: `PROJECT_ROOT\Server\bins\NoSSL\Win64\Release\` (for Optix Server without OpenSSL) or `PROJECT_ROOT\Client GUI\bins\NoSSL\Win64\Release\` (for Optix Client without OpenSSL).
+- **For 32-bit Windows**: `PROJECT_ROOT\Server\bins\OpenSSL\Win32\Release\` (for Optix Server with OpenSSL) or `PROJECT_ROOT\Client GUI\bins\OpenSSL\Win32\Release\` (for Optix Client with OpenSSL).
+- **For 32-bit Windows**: `PROJECT_ROOT\Server\bins\NoSSL\Win32\Release\` (for Optix Server without OpenSSL) or `PROJECT_ROOT\Client GUI\bins\NoSSL\Win32\Release\` (for Optix Client without OpenSSL).
+
+### Handling OpenSSL DLLs
+
+For the Optix version compiled with OpenSSL support, you must include the corresponding OpenSSL DLLs in the same directory as the compiled binaries. These DLLs are required for the application to function properly when using OpenSSL for secure communication.
+
+- For **32-bit Optix**: Copy the OpenSSL DLLs from `PROJECT_ROOT\Libraries\OpenSSL\x32\` to the `Win32\Release\` folder where the Optix binaries are located.
+- For **64-bit Optix**: Copy the OpenSSL DLLs from `PROJECT_ROOT\Libraries\OpenSSL\x64\` to the `Win64\Release\` folder.
+
+Ensure the correct DLLs are placed in the correct location for the respective platform (32-bit or 64-bit). Without these DLLs, the application will not be able to launch properly.
