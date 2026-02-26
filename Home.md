@@ -1,5 +1,7 @@
 # Get Started
 
+* [[Build Project|Build-Project]]
+
 # Main Features
 
 <table align=center>
