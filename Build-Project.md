@@ -89,9 +89,13 @@ The public version of Optix consists of two distinct applications, each availabl
 
 #### Optix Server
 
+<img alt="Optix Server Main Window" src="https://github.com/user-attachments/assets/62f725ed-9167-4a1c-bccf-2fc14bc219f9" />
+
 Optix Server is the core component that enables you to access and manage remote machines. It acts as the central control hub, providing administrators with the ability to manage multiple client devices remotely. This is the "command and control" part of the system, responsible for initiating and handling connections to the client applications.
 
 #### Optix Client
+
+<img alt="Optix Client Main Window" src="https://github.com/user-attachments/assets/3c5d91d9-54c8-4381-aef8-8e8daebe347b" />
 
 Optix Client is the counterpart to Optix Server. It is the application that receives control commands from the server, allowing remote management and interaction with the machine. The client securely* connects to an Optix Server, and **it is crucial that both the client and server are running the same version to ensure compatibility and proper communication**.
 
