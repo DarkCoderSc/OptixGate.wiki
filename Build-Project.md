@@ -118,10 +118,22 @@ The Optix project consists of two flavors (with and without OpenSSL support) and
 
 To open the project, locate the corresponding **Project Group** file (Client or Server) and open it in Delphi. The files are named with the `.groupproj` extension and can be opened either by double-clicking the file or through the Delphi IDE. 
 
-- **Optix Server**: The project group file for the server is located in `PROJECT_ROOT\Server\OptixGateGroup.groupproj`.
-- **Optix Client**: The project group file for the client is located in `PROJECT_ROOT\Client GUI\Client_GUIGroup.groupproj`.
+**Optix Server**: The project group file for the server is located in `PROJECT_ROOT\Server\OptixGateGroup.groupproj`.
 
-When you open the project group file in Delphi, you will see multiple project configurations. Each configuration has a flavor that is suffixed with `_OpenSSL`, indicating it is compiled with OpenSSL support.
+<img alt="Optix Server Project Group" src="https://github.com/user-attachments/assets/b5d083f7-3eab-4f03-8231-d4a22be15d97" />
+
+---
+
+**Optix Client**: The project group file for the client is located in `PROJECT_ROOT\Client GUI\Client_GUIGroup.groupproj`.
+
+<img alt="Optix Client Project Group" src="https://github.com/user-attachments/assets/ac4cbee5-8024-45d3-ae8e-edce1bcb4a86" />
+
+When you open the project group file (Server or Client) in Delphi, you will see multiple project configurations. Each configuration has a flavor that is suffixed with `_OpenSSL`, indicating it is compiled with OpenSSL support.
+
+Example for Server: 
+<p align="center">
+<img width="40%" alt="Optix Gate Server Flavors" src="https://github.com/user-attachments/assets/fd3b8e41-711c-4151-bab9-19ed003507a1" />
+</p>
 
 ##### Choosing the Target Platform (32-bit or 64-bit)
 
@@ -131,18 +143,32 @@ For each project flavor (Optix Server or Optix Client), you can choose to compil
 2. Locate **Target Platforms** and expand it by clicking on the small arrow next to it.
 3. Double-click on the platform you wish to activate (either **Windows 32-bit** or **Windows 64-bit**). The active platform will be displayed in bold.
 
+<p align="center">
+<img width="40%" alt="Change Protect Architecture" src="https://github.com/user-attachments/assets/c79c21b4-07a4-4648-9ae8-c53f5d824ae8" />
+</p>
+
 To build the entire Optix project (whether Server or Client), the easiest way is to use the **Build All Projects** option. In Delphi IDE, go to the main menu and select **Project > Build All Projects**.
+
+Example for Server:
+<img alt="Build All" src="https://github.com/user-attachments/assets/adde0b38-71d8-4ad8-bc4b-32d3d3861583" />
 
 Delphi will compile all the projects in the group, including both flavors (OpenSSL and NoSSL), and output the binaries to the respective folders.
 
 The compiled binaries will be placed in the following directories based on the target platform:
 
-- **For 64-bit Windows**: `PROJECT_ROOT\Server\bins\OpenSSL\Win64\Release\` (for Optix Server with OpenSSL) or `PROJECT_ROOT\Client GUI\bins\OpenSSL\Win64\Release\` (for Optix Client with OpenSSL).
-- **For 64-bit Windows**: `PROJECT_ROOT\Server\bins\NoSSL\Win64\Release\` (for Optix Server without OpenSSL) or `PROJECT_ROOT\Client GUI\bins\NoSSL\Win64\Release\` (for Optix Client without OpenSSL).
-- **For 32-bit Windows**: `PROJECT_ROOT\Server\bins\OpenSSL\Win32\Release\` (for Optix Server with OpenSSL) or `PROJECT_ROOT\Client GUI\bins\OpenSSL\Win32\Release\` (for Optix Client with OpenSSL).
-- **For 32-bit Windows**: `PROJECT_ROOT\Server\bins\NoSSL\Win32\Release\` (for Optix Server without OpenSSL) or `PROJECT_ROOT\Client GUI\bins\NoSSL\Win32\Release\` (for Optix Client without OpenSSL).
+- **For 64-bit Windows**
+  - **Optix Server with OpenSSL** : `PROJECT_ROOT\Server\bins\OpenSSL\Win64\Release\` 
+  - **Optix Client with OpenSSL** : `PROJECT_ROOT\Client GUI\bins\OpenSSL\Win64\Release\`
+  - **Optix Server NoSSL** : `PROJECT_ROOT\Server\bins\NoSSL\Win64\Release\` 
+  - **Optix Client NoSSL** : `PROJECT_ROOT\Client GUI\bins\NoSSL\Win64\Release\`
 
-### Handling OpenSSL DLLs
+- **For 32-bit Windows**
+  - **Optix Server with OpenSSL** : `PROJECT_ROOT\Server\bins\OpenSSL\Win32\Release\` 
+  - **Optix Client with OpenSSL** : `PROJECT_ROOT\Client GUI\bins\OpenSSL\Win32\Release\`
+  - **Optix Server NoSSL** : `PROJECT_ROOT\Server\bins\NoSSL\Win32\Release\` 
+  - **Optix Client NoSSL** : `PROJECT_ROOT\Client GUI\bins\NoSSL\Win32\Release\`
+
+#### Handling OpenSSL DLLs
 
 For the Optix version compiled with OpenSSL support, you must include the corresponding OpenSSL DLLs in the same directory as the compiled binaries. These DLLs are required for the application to function properly when using OpenSSL for secure communication.
 
@@ -150,3 +176,27 @@ For the Optix version compiled with OpenSSL support, you must include the corres
 - For **64-bit Optix**: Copy the OpenSSL DLLs from `PROJECT_ROOT\Libraries\OpenSSL\x64\` to the `Win64\Release\` folder.
 
 Ensure the correct DLLs are placed in the correct location for the respective platform (32-bit or 64-bit). Without these DLLs, the application will not be able to launch properly.
+
+Example for Server with OpenSSL support:
+<img alt="Compiled Binaries for Server (OpenSSL)" src="https://github.com/user-attachments/assets/3bf4495b-c0f4-4b0e-b7e5-1cb00b448ac1" />
+
+---
+
+# Automated Process
+
+For those with a professional license of Delphi (minimum Delphi version matching the latest Community Edition up to the latest available professional version), you can use the [`Dist.bat`](https://github.com/DarkCoderSc/OptixGate/blob/main/dist.bat) script to build both the **Server** and **Client** in all available flavors. This includes:
+
+- **OpenSSL** and **NoSSL** versions
+- **32-bit** and **64-bit** versions
+
+The script also ensures that the correct file structure is created by placing the appropriate OpenSSL library files in the correct location for each architecture. **As a result, both the Server and the Client will be ready for use**.
+
+All output files are placed in the **`Dist`** folder, located at the root of the project.
+
+## Important Note
+
+One manual step is required:
+
+- Before running the [`Dist.bat`](https://github.com/DarkCoderSc/OptixGate/blob/main/dist.bat) script, ensure that **Virtual Treeview** is manually installed via the Delphi IDE **GetIt Package Manager** (See [Install Virtual TreeView Using the GetIt Package Manager](#install-virtual-treeview-using-the-getit-package-manager)). 
+
+Normally, this step would be done automatically by the `Dist` script, but there is a known bug in the command-line version of **GetIt** that prevents the installation of Virtual Treeview via the command-line tool. You must install it manually before proceeding with the build process.
