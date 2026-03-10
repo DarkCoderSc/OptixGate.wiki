@@ -1,6 +1,6 @@
 # File Manager
 
-<img alt="sshot-1" src="https://github.com/user-attachments/assets/165a2b30-5cda-4490-8615-ac8c1bb9aeaf" />
+<img src="https://github.com/user-attachments/assets/59ff542c-79a5-4e13-89b2-8bfec12263f5" />
 
 ---
 
@@ -28,6 +28,10 @@
 * Navigate to the specified user folder (Go To), supporting relative paths and environment variables (e.g., %TEMP%).
 * Optionally (enabled by default), a browsed path tree view can be displayed to provide a hierarchical view of previously accessed paths.
 * Streaming file content (if permitted) allows reading files of any size in pages, similar to a book. Even files larger than several gigabytes can be read efficiently without heavy CPU, memory, or network usage, and without downloading the entire file.
+* Reactive Copy / Move (Cut) / Paste a file or directory (if permitted). "Reactive" means that file manager windows within the current user session remain synchronized: delete, create, and modify events are reflected across all open windows. The virtual clipboard is also shared between file manager windows.
+* Delete a file or directory (if permitted).
+* Rename a file or directory (if permitted).
+* Create a new directory (if permitted).
 
 ## ACL (Access Control List) Visibility
 
@@ -41,7 +45,23 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 * Blue: Read Only
 * Green: Full Access
 
-<img alt="sshot-1" src="https://github.com/user-attachments/assets/4c2169ca-3254-4aae-acf1-099f7b381858" />
+<img src="https://github.com/user-attachments/assets/8a2e8ada-c82f-4400-b342-f13de18c2fed" />
+
+## Copy / Move (Cut) and Paste
+
+The file currently in the virtual clipboard is visually represented by a copy icon with a blue foreground (for copied files) or a scissor icon with a red foreground (for cut files). These visual indicators are synchronized across all file manager windows within the current user session.
+
+You can paste the same copied file multiple times without resetting the virtual clipboard. In case of name collisions, the system automatically handles this by renaming the copied file or directory. This behavior uses the default naming method, where a new copy is created with a modified name (e.g., "file (1)", "file (2)", etc.).
+
+For cut items, you can paste them only once. This action resets the virtual clipboard, and, like with copied files, any name collisions are automatically resolved in the same way.
+
+## Copy File Example
+
+<img src="https://github.com/user-attachments/assets/6bb18a56-8a50-4270-b624-da489027e8f6" />
+
+## Cut (Move) File Example
+
+<img src="https://github.com/user-attachments/assets/86d96b55-959d-4088-ad2a-d8529020c664" />
 
 ---
 
@@ -70,6 +90,7 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 - [ ] Create new plain text file
 - [ ] Read / write plain text file
 - [ ] Browsing history like web browsers (tied to remote machine)
+- [ ] Bulk Download files (via a dedicated file list).
 
 ### Legend
 - [x] Implemented (Latest version)
