@@ -60,10 +60,11 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 - [x] Resolve file creation, last modification, and last access dates
 - [x] Stream readable file content to the Optix content streaming feature.
 - [ ] Resolve file attributes (e.g. hidden, archived, system etc..)
-- [ ] Create new folder
-- [ ] Delete folder / file
-- [ ] Copy / Cut item [folder / file]
-- [ ] Paste item [folder / file]
+- [x] Create new folder
+- [x] Delete folder / file
+- [x] Copy / Cut item [folder / file]
+- [x] Paste item [folder / file]
+- [ ] Rename file or directory name
 - [ ] User-defined favorite remote system locations (tied to remote machine)
 - [ ] Generic list of locations of interest that can be extended and shared across all machines
 - [ ] Create new plain text file
