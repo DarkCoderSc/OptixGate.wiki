@@ -57,11 +57,11 @@ For cut items, you can paste them only once. This action resets the virtual clip
 
 ## Copy File Example
 
-<img src="https://github.com/user-attachments/assets/6bb18a56-8a50-4270-b624-da489027e8f6" />
+<img src="https://github.com/user-attachments/assets/86d96b55-959d-4088-ad2a-d8529020c664" />
 
 ## Cut (Move) File Example
 
-<img src="https://github.com/user-attachments/assets/86d96b55-959d-4088-ad2a-d8529020c664" />
+<img src="https://github.com/user-attachments/assets/6bb18a56-8a50-4270-b624-da489027e8f6" />
 
 ---
 
