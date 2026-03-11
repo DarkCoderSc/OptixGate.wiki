@@ -79,7 +79,7 @@ For cut items, you can paste them only once. This action resets the virtual clip
 - [x] Folder tree mode: display browsed folder hierarchy as a tree (default: no)
 - [x] Resolve file size
 - [x] Resolve file creation, last modification, and last access dates
-- [x] Stream readable file content to the Optix content streaming feature.
+- [x] Stream readable file content to the Optix content streaming feature
 - [ ] Resolve file attributes (e.g. hidden, archived, system etc..)
 - [x] Create new folder
 - [x] Delete folder / file
@@ -91,8 +91,9 @@ For cut items, you can paste them only once. This action resets the virtual clip
 - [ ] Create new plain text file
 - [ ] Read / write plain text file
 - [ ] Browsing history like web browsers (tied to remote machine)
-- [ ] Bulk Download files (via checkbox).
+- [ ] Bulk Download files (via checkbox)
 - [ ] Bulk Upload ("multi-select" open dialog)
+- [ ] ZIP file or directory
 
 ### Legend
 - [x] Implemented (Latest version)
