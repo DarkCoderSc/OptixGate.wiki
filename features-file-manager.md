@@ -1,6 +1,6 @@
 # File Manager
 
-<img src="https://github.com/user-attachments/assets/59ff542c-79a5-4e13-89b2-8bfec12263f5" />
+<img src="https://github.com/user-attachments/assets/41b968e2-4c34-4aec-8c86-794d3e94fc64" />
 
 ---
 
@@ -45,7 +45,7 @@ Optionally (disabled by default), folders can be color-coded based on their acce
 * Blue: Read Only
 * Green: Full Access
 
-<img src="https://github.com/user-attachments/assets/8a2e8ada-c82f-4400-b342-f13de18c2fed" />
+<img src="https://github.com/user-attachments/assets/7176f220-2b95-4dfa-a438-467845ad36e9" />
 
 ## Copy / Move (Cut) and Paste
 
@@ -57,12 +57,11 @@ For cut items, you can paste them only once. This action resets the virtual clip
 
 ## Cut (Move) File Example
 
-<img src="https://github.com/user-attachments/assets/6bb18a56-8a50-4270-b624-da489027e8f6" />
-
+<img src="https://github.com/user-attachments/assets/c8b72b50-602e-4fe0-b18e-2787aecbb09f" />
 
 ## Copy File Example
 
-<img src="https://github.com/user-attachments/assets/86d96b55-959d-4088-ad2a-d8529020c664" />
+<img src="https://github.com/user-attachments/assets/056a9195-6bd6-4935-812d-9c6dc20612d3" />
 
 ---
 
@@ -91,8 +90,8 @@ For cut items, you can paste them only once. This action resets the virtual clip
 - [ ] Create new plain text file
 - [ ] Read / write plain text file
 - [ ] Browsing history like web browsers (tied to remote machine)
-- [ ] Bulk Download files (via checkbox)
-- [ ] Bulk Upload ("multi-select" open dialog)
+- [x] Bulk Download files (via checkbox)
+- [x] Bulk Upload ("multi-select" open dialog)
 - [ ] ZIP file or directory
 
 ### Legend
