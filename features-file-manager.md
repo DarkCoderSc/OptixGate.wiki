@@ -85,7 +85,7 @@ For cut items, you can paste them only once. This action resets the virtual clip
 - [x] Delete folder / file
 - [x] Copy / Cut item [folder / file]
 - [x] Paste item [folder / file]
-- [ ] Rename file or directory name
+- [x] Rename file or directory name
 - [ ] User-defined favorite remote system locations (tied to remote machine)
 - [ ] Generic list of locations of interest that can be extended and shared across all machines
 - [ ] Create new plain text file
