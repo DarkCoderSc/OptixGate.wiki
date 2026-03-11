@@ -70,7 +70,8 @@ For cut items, you can paste them only once. This action resets the virtual clip
 
 To enable bulk actions, you must check the "Enable Bulk Actions" option in the file manager's options popup menu (Options Button). This will display checkboxes on compatible files (which must be at least readable files).
 
-<img src="https://github.com/user-attachments/assets/3104dfbc-c5c7-48bb-a11f-e7c4c560e184" />
+<img src="https://github.com/user-attachments/assets/4ec3a1d9-9cca-420e-8188-f62802092f1a" />
+
 
 After enabling bulk actions, you can tick the checkboxes next to the files you wish to act upon. These checkboxes will allow you to select multiple files for a single action (such as downloading).
 
