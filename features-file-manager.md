@@ -22,9 +22,10 @@
 ## Implemented Functions
 
 * Browsing the remote file system.
-* Uploading a file to the current folder (if permitted).
-* Uploading a file to a selected folder (if permitted).
+* Uploading file(s) to the current folder (if permitted).
+* Uploading file(s) to a selected folder (if permitted).
 * Downloading a selected file (if permitted).
+* Download multiple files at the same time using bulk actions.
 * Navigate to the specified user folder (Go To), supporting relative paths and environment variables (e.g., %TEMP%).
 * Optionally (enabled by default), a browsed path tree view can be displayed to provide a hierarchical view of previously accessed paths.
 * Streaming file content (if permitted) allows reading files of any size in pages, similar to a book. Even files larger than several gigabytes can be read efficiently without heavy CPU, memory, or network usage, and without downloading the entire file.
@@ -62,6 +63,20 @@ For cut items, you can paste them only once. This action resets the virtual clip
 ## Copy File Example
 
 <img src="https://github.com/user-attachments/assets/056a9195-6bd6-4935-812d-9c6dc20612d3" />
+
+## Bulk Actions
+
+### Download Multiple Files
+
+To enable bulk actions, you must check the "Enable Bulk Actions" option in the file manager's options popup menu (Options Button). This will display checkboxes on compatible files (which must be at least readable files).
+
+<img src="https://github.com/user-attachments/assets/3104dfbc-c5c7-48bb-a11f-e7c4c560e184" />
+
+After enabling bulk actions, you can tick the checkboxes next to the files you wish to act upon. These checkboxes will allow you to select multiple files for a single action (such as downloading).
+
+**Key Feature:** You are not limited to selecting files from the current directory. The bulk actions feature supports cross-directory selection, meaning you can navigate to different directories while keeping your previous selections active.
+
+<img src="https://github.com/user-attachments/assets/c246ef1c-8f39-485d-a7e8-171711b1258b" />
 
 ---
 
