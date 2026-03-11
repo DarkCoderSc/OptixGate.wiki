@@ -91,7 +91,8 @@ For cut items, you can paste them only once. This action resets the virtual clip
 - [ ] Create new plain text file
 - [ ] Read / write plain text file
 - [ ] Browsing history like web browsers (tied to remote machine)
-- [ ] Bulk Download files (via a dedicated file list).
+- [ ] Bulk Download files (via checkbox).
+- [ ] Bulk Upload ("multi-select" open dialog)
 
 ### Legend
 - [x] Implemented (Latest version)
